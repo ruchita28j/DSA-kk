@@ -1,0 +1,3 @@
+# Hollow full pyramid 
+
+    

@@ -41,13 +41,13 @@ for i in range(n):
     print()"""
 
 #Hollow full pyramid
-n = int(input())
+"""n = int(input())
 for i in range(n):
-    for j in range(n-i-1):             # leading spaces
+    for j in range(n-i-1):             
         print(" ", end="")
     for j in range(i+1):
         if j == 0 or j == i or i == n-1:   # left, right, bottom wall
             print("* ", end="")
         else:
             print("  ", end="")        # 2 spaces, same width as "* "
-    print()
+    print()"""
