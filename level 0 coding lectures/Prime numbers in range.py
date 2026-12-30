@@ -1,6 +1,12 @@
-n = int(input())
-for i in range(n):
-    if i % 1 == 0 and i % i:
-        print(i,"is a prime number")
-    else:
-        print(i,"is not a prime number")
+start = 1
+end = 50
+ 
+for num in range(start, end + 1):
+    count = 0
+ 
+    for i in range(1, num + 1):
+        if num % i == 0:
+            count = count + 1
+ 
+    if count == 2:
+        print(num, end=" ")
