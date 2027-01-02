@@ -1,10 +1,15 @@
-arr = [[1,2,3,],[4,5,6],[7,8,9]]
-row = len(arr)
-col = len(arr[0])
-for i in range(1):
-    for j in range(col):
-        print(arr[i][j],end=" ")
-for i in range(1,2):
-    for j in range(col):
-        if arr[i]+[j] == 2:
-            print(arr[i][j])
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+n = len(matrix)
+
+for i in range(n):
+    for j in range(n):
+        if i == 0 or i == n - 1 or i + j == n - 1:
+            print(matrix[i][j], end=" ")
+        else:
+            print(" ", end=" ")
+    print()
